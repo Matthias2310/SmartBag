@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagamento - SmartBag</title>
+  <link rel="stylesheet" href="pag2.css">
+</head>
+<body>
+
+  <!-- Título da Página -->
+  <section class="payment-hero">
+    <h1>Finalizar Compra</h1>
+    <p>Revise seu pedido e insira os dados para pagamento seguro.</p>
+  </section>
+
+  <!-- Seção de Pagamento -->
+  <section class="payment-section">
+    <!-- Resumo do pedido -->
+    <div class="order-summary">
+      <h2>Resumo do Pedido</h2>
+      <div class="order-item">
+        <img src="Imagens/Cards (1).png" alt="SmartBag">
+        <div class="item-info">
+          <h3>SmartBag Pro</h3>
+          <p>Quantidade: 1</p>
+          <p>Preço: R$ 659,00</p>
+        </div>
+      </div>
+      <div class="total">
+        <h3>Total: R$ 659,00</h3>
+      </div>
+    </div>
+
+    <!-- Formulário de pagamento -->
+    <div class="payment-form">
+      <h2>Informações de Pagamento</h2>
+      <form>
+        <label for="nome">Nome Completo</label>
+        <input type="text" id="nome" name="nome" placeholder="Nome no cartão" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+        <label for="card">Número do Cartão</label>
+        <input type="text" id="card" name="card" placeholder="0000 0000 0000 0000" required>
+
+        <label for="validade">Validade</label>
+        <input type="text" id="validade" name="validade" placeholder="MM/AA" required>
+
+        <label for="cvv">CVV</label>
+        <input type="text" id="cvv" name="cvv" placeholder="123" required>
+
+        <label for="endereco">Endereço</label>
+        <input type="text" id="endereco" name="endereco" placeholder="Rua, Número, Bairro, Cidade" required>
+
+        <button type="submit" class="btn-pay">Pagar Agora</button>
+      </form>
+    </div>
+  </section>
+
+ <!-- Rodapé -->
+  <footer class="footer">
+      <div class="socials">
+        <a href="#"><img src="Imagens/4.png" alt="Instagram"></a>
+        <a href="#"><img src="Imagens/5.png" alt="Facebook"></a>
+        <a href="#"><img src="Imagens/6.png" alt="Whatsapp"></a>
+      </div>
+    </div>
+    <p>© 2025 SmartTech Solutions – Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
